@@ -1,14 +1,18 @@
-\# SRS Requirement Review
+\# Software Requirements Specification (SRS) Review
 
 
 
 \## Requirement 1
 
-Original: The system should be user-friendly.
+
+
+Original Requirement:
+
+The system should be user-friendly.
 
 
 
-Problems:
+Issues:
 
 \- Not clear
 
@@ -20,7 +24,7 @@ Problems:
 
 Improved Requirement:
 
-The system shall allow users to complete registration within 2 minutes without assistance.
+The system shall allow users to complete account registration within 2 minutes without external assistance.
 
 
 
@@ -28,11 +32,15 @@ The system shall allow users to complete registration within 2 minutes without a
 
 \## Requirement 2
 
-Original: The system shall store student records safely.
+
+
+Original Requirement:
+
+The system shall store student records safely.
 
 
 
-Problems:
+Issues:
 
 \- Ambiguous
 
@@ -42,7 +50,7 @@ Problems:
 
 Improved Requirement:
 
-The system shall store student records using encrypted database storage with authenticated access.
+The system shall store student records in an encrypted database with authenticated access control.
 
 
 
@@ -50,11 +58,15 @@ The system shall store student records using encrypted database storage with aut
 
 \## Requirement 3
 
-Original: The system should load quickly.
+
+
+Original Requirement:
+
+The system should load quickly.
 
 
 
-Problems:
+Issues:
 
 \- Not measurable
 
@@ -64,7 +76,7 @@ Problems:
 
 Improved Requirement:
 
-The system homepage shall load within 3 seconds under normal internet conditions.
+The system homepage shall load within 3 seconds under normal network conditions.
 
 
 
@@ -72,17 +84,23 @@ The system homepage shall load within 3 seconds under normal internet conditions
 
 \## Requirement 4
 
-Original: The system shall allow users to register, login, and manage their profile.
+
+
+Original Requirement:
+
+The system shall allow users to register, login, and manage their profile.
 
 
 
-Problems:
+Issues:
 
-\- Not atomic
+\- Not atomic (contains multiple requirements)
 
 
 
 Improved Requirements:
+
+
 
 1\. The system shall allow users to register using email and password.
 
@@ -96,11 +114,15 @@ Improved Requirements:
 
 \## Requirement 5
 
-Original: The system shall send notifications.
+
+
+Original Requirement:
+
+The system shall send notifications.
 
 
 
-Problems:
+Issues:
 
 \- Incomplete
 
@@ -110,5 +132,5 @@ Problems:
 
 Improved Requirement:
 
-The system shall send email notifications when user account information is changed.
+The system shall send email notifications to users when account information is updated.
 
